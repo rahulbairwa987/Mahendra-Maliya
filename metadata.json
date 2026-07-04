@@ -1,0 +1,6 @@
+{
+  "name": "Truhome Finance Home Loans - Mahendra Maliya",
+  "description": "Professional home loan advisory and sales portal of Mahendra Maliya, Sales Manager at Truhome Finance Limited. Calculate EMIs, check eligibility, and apply for home loans online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
